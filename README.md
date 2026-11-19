@@ -1,7 +1,11 @@
 # Adewale Adegunwa — Portfolio
 
-Static portfolio for https://sejiro17.github.io.
+Static portfolio for GitHub Pages, published from the root of the main branch.
 
-Publish from the main branch root using GitHub Pages.
+- `index.html`: the portfolio
+- `resume.html`: the résumé as a web page (print-friendly)
+- `site.css`: shared styles
+- `fonts/`: self-hosted Fira Sans (SIL Open Font License, see `fonts/OFL.txt`)
+- `img/`: portrait, avatar and share image (metadata removed)
 
-The resume is displayed as a webpage. Reporting demos contain illustrative data only.
+All figures on the site come from the public project repositories linked on each project. No company data is shown.
